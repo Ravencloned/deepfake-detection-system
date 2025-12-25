@@ -1,0 +1,8 @@
+flask
+torch
+torchvision
+opencv-python
+numpy
+face-recognition
+scikit-image
+werkzeug
