@@ -1,17 +1,18 @@
-- FOLDER TITLE: DEEPFAKE_DETECTION
+Install Python packages from the repository root:
 
-- The Modules in the Project:
-  1. Flask Backend (DeepFake_Detection)
-  
-- To install required Python Packages:
-  1. Execute 'pip install -r requirements.txt' in terminal.
-  
-- To run this Project:
-  1. Go in DeepFake_Detection directory --> 'cd DeepFake_Detection'
+    pip install -r requirements.txt
 
-  2. Run Command --> 'python server.py'
-  
-- That's it! You've succesfully executed the Project.
+Start the Flask app:
 
-- If you've any doubts. Please, feel free to contact us and we will be ready to help.
+    python server.py
 
+It listens on http://127.0.0.1:3000.
+
+Detection also needs files this repository does not contain:
+
+    model/df_model.pt
+    templates/index.html
+
+Create Uploaded_Files/ before posting a video. server.py saves the upload there and does not create the directory.
+
+See README.md for the model, the /Detect request, and the response shape.
